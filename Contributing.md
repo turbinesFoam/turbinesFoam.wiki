@@ -1,0 +1,1 @@
+Development is done via Git/GitHub. If you'd like to contribute, please fork the repository, make your changes, and submit a pull request.
