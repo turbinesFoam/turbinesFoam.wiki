@@ -1,0 +1,1 @@
+Currently, tests are run in a somewhat hacky way, using the Python Nose testing library. Essentially, the end results of the code are tested, rather than unit tests. 
