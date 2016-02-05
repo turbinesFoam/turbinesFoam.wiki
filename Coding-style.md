@@ -1,0 +1,1 @@
+All code should follow the [OpenFOAM code style guidelines](http://www.openfoam.org/contrib/code-style.php).
