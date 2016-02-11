@@ -1,0 +1,1 @@
+Code in the `master` branch should always be compatible with the latest release of OpenFOAM from the [OpenFOAM Foundation](http://openfoam.org). Earlier versions of OpenFOAM will not be supported actively, but there may incidentally be compatible branches.
