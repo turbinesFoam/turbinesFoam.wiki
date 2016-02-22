@@ -1,4 +1,4 @@
-All code should follow the [OpenFOAM code style guidelines](http://www.openfoam.org/contrib/code-style.php).
+All code should follow the [OpenFOAM code style guidelines](http://www.openfoam.org/contrib/code-style.php). Some code style guidelines can be checked by running the `checkStyle` script.
 
 Some highlights:
 
