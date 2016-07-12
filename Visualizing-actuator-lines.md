@@ -1,5 +1,3 @@
-## Steps to visualize actuator lines
-
 Visualization of the actuator lines can be performed with [ParaView](http://www.paraview.org/), and allow the actuator line element data (e.g. velocity, forces, position) to be post-processed.  There are several steps in order to load the actuator line VTK and also sync this with the CFD simulation:
 
 1. Convert the CFDs simulation data to VTK format with the `foamToVTK` utility.  This is achieved in serial with the command `foamToVTK`, and `mpirun -np <number of processors> foamToVTK -parallel` for parallel simulations.  This utility will convert all of your written `vol*Field` data to VTK format and place them in a folder called VTK in your case directory
@@ -10,7 +8,7 @@ Visualization of the actuator lines can be performed with [ParaView](http://www.
 6. The actuator line data can be selected from the top toolbar, much like the fluid VTK data.
 
 
-## Notes on visualization
+## Notes
 
 * The ASCII VTK file format does not know about time so we must sequence the data in order to match the actuator line positions with the CFD data.
 * At present, only the velocity, force, and position data can be visualized. 
