@@ -1,4 +1,4 @@
-### Steps to Visualize Actuator Line
+## Steps to visualize actuator lines
 
 Visualization of the actuator lines can be performed with [ParaView](http://www.paraview.org/), and allow the actuator line element data (e.g. velocity, forces, position) to be post-processed.  There are several steps in order to load the actuator line VTK and also sync this with the CFD simulation:
 
@@ -9,8 +9,8 @@ Visualization of the actuator lines can be performed with [ParaView](http://www.
 5. To improve visualization of the actuator lines, you can apply the tube filter and adjust the visualization characteristics e.g. radius.  If a tube filter is applied, the original actuator line data is grayed out and the tube will be used for visualization and data analysis.
 6. The actuator line data can be selected from the top toolbar, much like the fluid VTK data.
 
-### Notes on Visualization
+
+## Notes on visualization
 
 * The ASCII VTK file format does not know about time so we must sequence the data in order to match the actuator line positions with the CFD data.
-
 * At present, only the velocity, force, and position data can be visualized. 
