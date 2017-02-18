@@ -1,4 +1,4 @@
-Actuator lines and associated data (e.g. velocity, forces, position) can be visualized with [ParaView](http://www.paraview.org/). There are several steps in order to load the actuator line VTK (currently only written on the `al-viz` branch) and also sync this with the CFD simulation:
+Actuator lines and associated data (e.g. velocity, forces, position) can be visualized with [ParaView](http://www.paraview.org/). There are several steps in order to load the actuator line VTKs (currently only written on the `al-viz` branch) and sync these with the CFD simulation data:
 
 1. Convert the CFD simulation data to VTK format with the `foamToVTK` utility.  This is achieved in serial with the command `foamToVTK`, and `mpirun -np <number of processors> foamToVTK -parallel` for parallel simulations.  This utility will convert all of your written `vol*Field` data to VTK format and place them in a folder called VTK in your case directory.
 2. Start ParaView with the command `paraview` from the command line.  Select file>open in order to load the VTK data.
