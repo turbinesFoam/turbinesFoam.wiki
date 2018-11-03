@@ -1,0 +1,3 @@
+The drawing below shows how actuator lines are defined and discretized into actuator line elements. Actuator line geometry is entered in the dictionaries as "geometry points". `actuatorLineSource::createElements` takes this geometry and linearly interpolates (if necessary) to determine the locations of the actuator line elements, positioned by their quarter-chord location.
+
+![image](https://user-images.githubusercontent.com/4604869/37824893-738426ba-2e64-11e8-8620-6a2c336365df.png)
